@@ -1,0 +1,22 @@
+# Supermarket Sales Dashboard
+
+## What I Did
+- Cleaned and transformed supermarket sales dataset using Power Query
+- Built relationships between tables (Fact & Dimensions)
+- Created KPIs and visuals to show overall sales performance
+
+## Dataset
+- Example supermarket sales data from course
+- Tables: Sales, Products, Customers, Date
+
+## KPIs / Visuals
+- Total Sales
+- Sales by Category
+- Monthly Sales Trend
+- Top Products
+
+## Notes
+This dashboard was created as part of a course project to practice Power BI and data modeling.
+
+## Preview
+![Supermarket Sales Dashboard displaying total sales of $322.97K, total income of $15.38K, average rating of 6.97, and total quantity of 6K. The dashboard includes a filter panel for month, branch, and city selection. Key visualizations show average rating gauge at 6.97 out of 10, gross income trend by day fluctuating between $200-$800, total sales by gender comparing female and male customers at approximately $200K each, quantity distribution across branches A, B, and C, product line quantities for Electronics, Food and Beverages, Sports and Travel, Home and Lifestyle, Fashion Accessories, and Health and Beauty, and total sales by city with Naypyidaw at 34%, Yangon at 33%, and Mandalay at the remaining percentage.](First Dashboard.jpeg)

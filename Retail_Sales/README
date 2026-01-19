@@ -1,0 +1,22 @@
+# Retail Sales Dashboard
+
+## What I Did
+- Cleaned and transformed retail sales dataset using Power Query
+- Built relationships between tables (Fact & Dimensions)
+- Created KPIs and visuals to show retail performance and trends
+
+## Dataset
+- Example retail sales data from course
+- Tables: Sales, Products, Customers, Date
+
+## KPIs / Visuals
+- Total Sales
+- Sales by Month
+- Top Products
+- Year-over-Year Sales Comparison
+
+## Notes
+This dashboard was created as part of a course task to practice Power BI and data modeling.
+
+## Preview
+![Dashboard Screenshot](Second Dashboard.jpeg)
